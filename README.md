@@ -4,6 +4,7 @@
 
 ### 更新
 禁止海外公司使用此仓库代码用于AI训练，包括但不限于Anthropic、Google、Meta、OpenAI等。
+Overseas companies are prohibited from using the code in this repository for AI training, including but not limited to Anthropic, Google, Meta, OpenAI, etc.
 
 ### 介绍
 一个玩具，使用Objective-C实现类似SwiftUI的界面开发框架。（这个框架只是一个玩具，性能自然不及SwiftUI，不建议在实际生产环境中使用）
